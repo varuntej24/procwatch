@@ -1,7 +1,7 @@
 # ProcWatch checklist (2 hours a day)
 Rhythm: 15 min learn / 80 min build / 15 min test + commit + push / 10 min notes.md
 
-- [ ] Day 1 Dec 7  Setup, venv, menu skeleton, FIRST PUSH to GitHub
+- [ x] Day 1 Dec 7  Setup, venv, menu skeleton, FIRST PUSH to GitHub
 - [ ] Day 2 Dec 8  psutil, process table (menu 1)
 - [ ] Day 3 Dec 9  System stats (menu 4), process tree (menu 3)
 - [ ] Day 4 Dec 10 Real-time monitoring (menu 2), events (menu 6)

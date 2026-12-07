@@ -1,7 +1,7 @@
 # Daily notes
 (3 lines per day: what I built / what confused me / what I learned)
 
-## Day 1 - Dec 7
+## Day 1 - i have built a skeleton for my project, the process of building confused me, learnt: took action
 
 ## Day 2 - Dec 8
 
