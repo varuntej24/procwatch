@@ -1,0 +1,26 @@
+def show_menu():
+    print("\n=== ProcWatch ===")
+    print("1. All processes")
+    print("2. Real-time monitoring")
+    print("3. Process tree")
+    print("4. System resource usage")
+    print("5. Security alerts")
+    print("6. Recent process events")
+    print("7. Exit")
+
+
+def main():
+    while True:
+        show_menu()
+        choice = input("Choose an option (1-7): ")
+        if choice == "7":
+            print("Goodbye!")
+            break
+        elif choice in ["1", "2", "3", "4", "5", "6"]:
+            print("Not built yet")
+        else:
+            print("Invalid choice. Please type a number from 1 to 7.")
+
+
+if __name__ == "__main__":
+    main()

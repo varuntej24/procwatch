@@ -1,0 +1,9 @@
+{
+  "suspicious_folders": ["temp", "downloads", "appdata", "public"],
+  "suspicious_cmdline_patterns": ["-enc", "-encodedcommand", "-executionpolicy bypass", "-windowstyle hidden"],
+  "protected_names": {
+    "svchost.exe": "c:\\windows\\system32",
+    "lsass.exe": "c:\\windows\\system32"
+  },
+  "poll_interval_seconds": 2
+}
