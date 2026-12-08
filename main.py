@@ -1,3 +1,4 @@
+from core.monitor import monitor, show_recent_events
 from core.process_reader import get_all_processes
 from core.system_stats import get_system_stats
 from core.tree import print_tree
@@ -25,13 +26,17 @@ def main():
         elif choice == "1":
             processes = get_all_processes()
             print_process_table(processes)
+        elif choice == "2":
+            monitor()
         elif choice == "3":
             processes = get_all_processes()
             print_tree(processes)
         elif choice == "4":
             stats = get_system_stats()
             print_system_stats(stats)
-        elif choice in ["2", "5", "6"]:
+        elif choice == "6":
+            show_recent_events()
+        elif choice == "5":
             print("Not built yet")
         else:
             print("Invalid choice. Please type a number from 1 to 7.")
