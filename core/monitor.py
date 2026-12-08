@@ -2,6 +2,7 @@ import time
 from datetime import datetime
 
 from core.process_reader import get_all_processes
+from storage.logger import log_record
 
 recent_events = []
 
@@ -21,6 +22,7 @@ def add_event(event_type, proc):
     recent_events.append(event)
     if len(recent_events) > 100:
         recent_events.pop(0)
+    log_record("event", event)
     return event
 
 

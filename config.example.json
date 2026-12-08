@@ -1,5 +1,11 @@
 {
   "suspicious_folders": ["temp", "downloads", "appdata", "public"],
+  "trusted_paths": [
+    "\\appdata\\local\\programs\\microsoft vs code\\",
+    "\\appdata\\local\\programs\\notion\\",
+    "\\appdata\\local\\microsoft\\onedrive\\",
+    "\\appdata\\local\\google\\chrome\\"
+  ],
   "suspicious_cmdline_patterns": ["-enc", "-encodedcommand", "-executionpolicy bypass", "-windowstyle hidden"],
   "protected_names": {
     "svchost.exe": "c:\\windows\\system32",

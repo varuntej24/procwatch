@@ -16,3 +16,15 @@ def print_system_stats(stats):
     print(f"CPU:  {stats['cpu_percent']:.1f}%")
     print(f"RAM:  {stats['ram_used_gb']:.1f} / {stats['ram_total_gb']:.1f} GB ({stats['ram_percent']:.1f}%)")
     print(f"Disk: {stats['disk_used_gb']:.1f} / {stats['disk_total_gb']:.1f} GB ({stats['disk_percent']:.1f}%)")
+
+
+def print_alerts(alerts):
+    print("\n--- Security Alerts ---")
+    if not alerts:
+        print("No alerts. Nothing suspicious found.")
+        return
+    for a in alerts:
+        print(f"[{a['severity'].upper():<6}] {a['name']} (PID {a['pid']}): {a['reason']}")
+        if a["exe"]:
+            print(f"         {a['exe']}")
+    print(f"\n{len(alerts)} alert(s). Alerts are hints, not proof of malware.")
