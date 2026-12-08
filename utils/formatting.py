@@ -9,3 +9,10 @@ def print_process_table(processes, limit=30):
 
     shown = min(limit, len(ordered))
     print(f"\nShowing top {shown} of {len(ordered)} processes (by memory)")
+
+
+def print_system_stats(stats):
+    print("\n--- System Resource Usage ---")
+    print(f"CPU:  {stats['cpu_percent']:.1f}%")
+    print(f"RAM:  {stats['ram_used_gb']:.1f} / {stats['ram_total_gb']:.1f} GB ({stats['ram_percent']:.1f}%)")
+    print(f"Disk: {stats['disk_used_gb']:.1f} / {stats['disk_total_gb']:.1f} GB ({stats['disk_percent']:.1f}%)")
