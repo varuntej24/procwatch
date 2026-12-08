@@ -1,5 +1,6 @@
 from core.process_reader import get_all_processes
 from core.system_stats import get_system_stats
+from core.tree import print_tree
 from utils.formatting import print_process_table, print_system_stats
 
 
@@ -24,10 +25,13 @@ def main():
         elif choice == "1":
             processes = get_all_processes()
             print_process_table(processes)
+        elif choice == "3":
+            processes = get_all_processes()
+            print_tree(processes)
         elif choice == "4":
             stats = get_system_stats()
             print_system_stats(stats)
-        elif choice in ["2", "3", "5", "6"]:
+        elif choice in ["2", "5", "6"]:
             print("Not built yet")
         else:
             print("Invalid choice. Please type a number from 1 to 7.")
