@@ -1,3 +1,7 @@
+from core.process_reader import get_all_processes
+from utils.formatting import print_process_table
+
+
 def show_menu():
     print("\n=== ProcWatch ===")
     print("1. All processes")
@@ -16,7 +20,10 @@ def main():
         if choice == "7":
             print("Goodbye!")
             break
-        elif choice in ["1", "2", "3", "4", "5", "6"]:
+        elif choice == "1":
+            processes = get_all_processes()
+            print_process_table(processes)
+        elif choice in ["2", "3", "4", "5", "6"]:
             print("Not built yet")
         else:
             print("Invalid choice. Please type a number from 1 to 7.")
